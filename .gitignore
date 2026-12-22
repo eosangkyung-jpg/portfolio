@@ -1,0 +1,18 @@
+# 원본 자료 (공고, 발표 자료, 캡처): 커밋하지 않는다
+materials/
+
+# 키·토큰
+.env
+.env.*
+*.pem
+*.key
+
+# 도구·시스템 파일
+.claude/settings.local.json
+.vercel/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# 수업 안내 링크가 든 작업 지침: 공개하지 않는다
+3차프로젝트_작업지침.md

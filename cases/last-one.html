@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LAST ONE | 어상경</title>
+<meta name="description" content="즉흥 추리극 웹앱 LAST ONE. 화면 규칙과 그래픽 규칙을 쓰고, 생성형 AI로 인물 6명과 단서 그림 23장을 만들었습니다.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="../">어상경</a>
+    <nav aria-label="주요 메뉴">
+      <a href="../#projects">프로젝트</a>
+      <a href="../#about">소개</a>
+      <a href="../#contact">연락</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article>
+    <div class="case-head">
+      <div class="wrap">
+        <p class="back mono dim">02 / 케이스</p>
+        <h1>LAST ONE</h1>
+        <p class="one">친구 4~6명이 한자리에 모여 각자 폰으로 하는 즉흥 추리극 웹앱입니다. 저는 화면 규칙과 그래픽 규칙을 쓰고, 생성형 AI로 그림 전체를 만들었습니다.</p>
+
+        <dl class="meta">
+          <div><dt>형태</dt><dd>팀 프로젝트 (5명)</dd></div>
+          <div><dt>기간</dt><dd>2026.11.25 – 12.01</dd></div>
+          <div><dt>내 역할</dt><dd>UI, 디자인, 그림</dd></div>
+          <div><dt>도구</dt><dd>Claude Code, ChatGPT 이미지 생성</dd></div>
+        </dl>
+
+        <div class="nums">
+          <div>
+            <p class="n"><b>23</b>장</p>
+            <h3>단서 그림</h3>
+            <p>프롬프트를 쓰고 직접 뽑아 고름</p>
+          </div>
+          <div>
+            <p class="n">6명</p>
+            <h3>인물 그림</h3>
+            <p>프롬프트를 v1에서 v3까지 고쳐 화풍 확정</p>
+          </div>
+          <div>
+            <p class="n">2개</p>
+            <h3>규칙 문서</h3>
+            <p>화면 규칙 DESIGN.md, 그래픽 규칙 ART.md</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+
+      <section class="step">
+        <header><span class="no mono">1</span><h2>문제</h2></header>
+        <div class="body">
+          <p>집이나 카페에 모인 친구 4~6명이 머더 미스터리를 하려면 키트가 비싸고, 한 번 하면 끝입니다. 사람이 진행을 맡으면 그 사람은 게임을 즐기지 못합니다. 팀은 폰이 비밀 카드와 진행자 역할을 하고, 사람들은 얼굴을 보고 이야기하는 웹앱을 만들기로 했습니다.</p>
+          <p><strong>제가 맡은 문제는 "한 작품처럼 보이게 하기"였습니다.</strong> 화면, 그림, 영상을 여러 사람이 나눠 만들고, 생성형 AI 그림은 뽑을 때마다 모양이 달라집니다. 앞으로 사건과 인물이 늘어도 같은 양식으로 그릴 수 있어야 했습니다.</p>
+        </div>
+      </section>
+
+      <section class="step">
+        <header><span class="no mono">2</span><h2>내 역할과 판단</h2></header>
+        <div class="body">
+          <div class="split">
+            <div>
+              <h4>내가 한 일</h4>
+              <ul class="dots">
+                <li>화면 규칙 DESIGN.md (토큰, 컴포넌트 9개)</li>
+                <li>그래픽 규칙 ART.md</li>
+                <li>로고, 파비콘, 홈 키 비주얼</li>
+                <li>인물 6명, 단서 그림 23장, 라운드 배경</li>
+                <li>만든 그림을 화면에 붙이기</li>
+              </ul>
+            </div>
+            <div>
+              <h4>팀이 한 일</h4>
+              <ul class="dots">
+                <li>기획 문서, 시나리오, 소리 (PO)</li>
+                <li>DB, 실시간 진행, 투표, 해설 (개발 2명)</li>
+                <li>오프닝·엔딩 등 영상 (영상 담당)</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3>판단 1. 그림보다 규칙 문서를 먼저</h3>
+          <p>그림을 뽑기 전에 화면 규칙과 그래픽 규칙을 문서로 먼저 썼습니다. 방향은 클래식 필름 누아르의 강한 명암에 1950~60년대 그래픽 디자인의 단순한 색면을 더한 것입니다. 범죄, 비밀, 긴장을 전하려고 블랙 바탕에 레드를 골랐습니다.</p>
+
+          <h3>판단 2. 인물 화풍은 두 안을 만들어 비교</h3>
+          <p>인물 1차 이미지를 화풍 A와 B 두 안으로 정리해 비교하고 A로 확정했습니다. 처음에는 6명이 모두 같은 곳을 보고 있어서, 체형, 머리, 옷, 자세가 확실히 다르게 프롬프트를 다시 썼습니다.</p>
+          <figure class="wide">
+            <img src="../assets/lastone/style-ab.webp" alt="인물 화풍 A안과 B안을 위아래로 나란히 놓은 비교표" width="1300" height="940" loading="lazy">
+            <figcaption><b>화풍 A안(위)과 B안(아래)</b>A안으로 확정</figcaption>
+          </figure>
+
+          <h3>판단 3. 홈 그림은 AI 시안 대신 직접 뽑은 것으로</h3>
+          <p>AI가 낸 키 비주얼 시안 3개 대신 제가 직접 뽑은 "폭풍 구름 아래 섬의 노을"로 정했습니다. 로고 크기는 230, 300, 350 세 가지를 비교 페이지로 보고 300으로 골랐습니다.</p>
+          <div class="shots">
+            <figure>
+              <img src="../assets/lastone/home.webp" alt="LAST ONE 홈 화면. 붉은 해와 섬 그림 위에 흰 로고, 아래에 방 코드 입력과 방 만들기 버튼" width="390" height="844" loading="lazy">
+              <figcaption><b>홈 화면 (390px)</b>키 비주얼과 로고 적용</figcaption>
+            </figure>
+            <figure>
+              <img src="../assets/lastone/clues.webp" alt="단서 그림 네 장. 트로피, 가방과 수건, 휴대폰, 사진" width="1024" height="1536" loading="lazy">
+              <figcaption><b>단서 그림</b>인물과 같은 색과 명암 규칙</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="step">
+        <header><span class="no mono">3</span><h2>과정</h2></header>
+        <div class="body">
+          <div class="split">
+            <div>
+              <h4>AI가 한 것</h4>
+              <ul class="dots">
+                <li>규칙 문서 초안과 컴포넌트 코드 (Claude Code)</li>
+                <li>프롬프트 검수: 규격과 공통 문장이 다 들어갔는지 확인</li>
+                <li>이미지 생성 (ChatGPT, 제가 직접 돌림)</li>
+                <li>그림 자르기, 크기 맞추기, 화면에 붙이기</li>
+              </ul>
+            </div>
+            <div>
+              <h4>내가 결정한 것</h4>
+              <ul class="dots">
+                <li>아트 방향과 색, 화풍 A안</li>
+                <li>어떤 그림을 쓰고 어떤 그림을 다시 뽑을지</li>
+                <li>버튼 색을 그래픽 레드로 통일</li>
+                <li>단서 그림의 안전 영역을 넓히기</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3>AI 결과에서 잡아낸 것 3가지</h3>
+          <ul class="dots">
+            <li><strong>빠진 색.</strong> 인물 프롬프트에서 팔레트 6색 중 2색이 빠져 있었습니다. 다시 검토하게 해서 찾았고, 프롬프트 6개에 같은 문장이 모두 들어갔는지 세어 확인했습니다.</li>
+            <li><strong>설정과 어긋난 그림자.</strong> 유령 그림의 벽 그림자가 모자 없는 사람 모양으로 읽혀 "검은 볼캡" 설정과 맞지 않았습니다. 흐리게 덮지 않고 프롬프트를 다시 써서 다시 뽑았습니다.</li>
+            <li><strong>실제와 다른 캡처.</strong> 팀에 공유할 캡처의 화면이 실제 서비스와 달랐습니다. AI가 글과 모양을 어림으로 넣었기 때문이었고, 실제 코드의 글과 토큰으로 다시 캡처했습니다.</li>
+          </ul>
+          <figure>
+            <div class="shots six">
+              <img src="../assets/lastone/char-athlete.webp" alt="인물 그림: 운동복을 입은 사람" width="900" height="1350" loading="lazy">
+              <img src="../assets/lastone/char-fav.webp" alt="인물 그림: 니트를 입은 사람" width="900" height="1350" loading="lazy">
+              <img src="../assets/lastone/char-influencer.webp" alt="인물 그림: 긴 머리에 코트를 입은 사람" width="900" height="1350" loading="lazy">
+              <img src="../assets/lastone/char-medic.webp" alt="인물 그림: 청진기를 건 사람" width="900" height="1350" loading="lazy">
+              <img src="../assets/lastone/char-villain.webp" alt="인물 그림: 정장 깃을 잡은 사람" width="900" height="1350" loading="lazy">
+              <img src="../assets/lastone/char-writer.webp" alt="인물 그림: 후드를 입은 사람" width="900" height="1350" loading="lazy">
+            </div>
+            <figcaption><b>확정한 인물 6명 (v3)</b>체형, 머리, 옷, 자세가 서로 다르게</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="step">
+        <header><span class="no mono">4</span><h2>결과</h2></header>
+        <div class="body">
+          <ul class="dots">
+            <li>인물 6명, 단서 그림 23장, 라운드 배경, 키 비주얼, 로고를 만들어 인물 카드, 단서 카드, 투표, 온보딩, 속보 화면에 붙였습니다.</li>
+            <li>11월 25일부터 30일까지 제 커밋은 23건입니다.</li>
+            <li>서비스는 배포되어 지금도 열립니다.</li>
+          </ul>
+          <h3>확인하지 못한 것</h3>
+          <p>실제 모임에서 그림이 몰입에 도움이 됐는지, 단서 그림이 단서로 읽혔는지는 숫자로 확인하지 못했습니다. 팀 전체로도 실제 모임 플레이테스트는 다음 단계로 남겼습니다.</p>
+        </div>
+      </section>
+
+      <section class="step">
+        <header><span class="no mono">5</span><h2>배운 점</h2></header>
+        <div class="body">
+          <ul class="dots">
+            <li><strong>같은 표는 한 곳에서만 고칩니다.</strong> 인물 표가 두 문서에 있어서 서로 어긋났습니다.</li>
+            <li><strong>그림은 실제 화면 크기에서 봅니다.</strong> 폰에서는 영상이 약 165×290px로 보여서, 크게 볼 때 멀쩡하던 표시가 12×5px로 줄었습니다.</li>
+            <li><strong>공유하는 캡처는 실제 코드로 찍습니다.</strong> 어림으로 만든 화면은 팀의 판단을 틀리게 합니다.</li>
+          </ul>
+          <h3>다음에 다르게 할 것</h3>
+          <p>그림을 다 만든 뒤가 아니라 몇 장만 만든 시점에 사람에게 보여 주고, 단서로 읽히는지부터 확인하겠습니다. DIVE에서 한 것처럼 두 안을 만들어 숫자로 고르는 과정을 그림에도 넣겠습니다.</p>
+        </div>
+      </section>
+
+      <section class="step">
+        <header><span class="no mono">6</span><h2>링크</h2></header>
+        <div class="body">
+          <ul class="links">
+            <li><a class="link" href="https://ikujo.vercel.app" rel="noopener">배포 주소</a><span class="mono dim">ikujo.vercel.app · 4명 이상 모여야 한 판 가능</span></li>
+            <li><a class="link" href="https://github.com/IKUZO-org/ikujo" rel="noopener">GitHub (팀 레포)</a><span class="mono dim">github.com/IKUZO-org/ikujo</span></li>
+            <li><a class="link" href="https://github.com/IKUZO-org/ikujo/blob/main/ART.md" rel="noopener">그래픽 규칙 ART.md</a><span class="mono dim">제가 쓴 문서</span></li>
+            <li><a class="link" href="https://github.com/IKUZO-org/ikujo/blob/main/DESIGN.md" rel="noopener">화면 규칙 DESIGN.md</a><span class="mono dim">제가 쓴 문서</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="next">
+        <span class="mono dim">이전 케이스 01</span>
+        <a href="dive.html">DIVE</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap mono">
+    <span>어상경 · 콘텐츠 디자이너</span>
+    <span>2026.12</span>
+  </div>
+</footer>
+
+</body>
+</html>
