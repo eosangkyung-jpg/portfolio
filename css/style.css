@@ -359,3 +359,8 @@ tbody th { font-weight: 700; }
   .nums .n { font-size: 52px; }
   .next a { font-size: 28px; }
 }
+
+/* 2026-12-23 썸네일을 가로 그림으로 */
+.card .shot { aspect-ratio: 2 / 1; }
+.card .shot img { object-position: top center; }
+@media (max-width: 900px) { .card .shot { aspect-ratio: 2 / 1; } }
