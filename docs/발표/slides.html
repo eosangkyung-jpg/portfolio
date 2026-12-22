@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>발표 자료 | 어상경</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+  @page { size: 1920px 1080px; margin: 0; }
+  :root { --paper:#F5F2EC; --ink:#17150F; --red:#D9401F; --dim:rgba(23,21,15,.65); --line:rgba(23,21,15,.15);
+    --sans:"Pretendard Variable",Pretendard,"Malgun Gothic",sans-serif; --mono:"JetBrains Mono","Pretendard Variable",Pretendard,monospace; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #ccc; font-family: var(--sans); color: var(--ink); word-break: keep-all; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slide { width: 1920px; height: 1080px; background: var(--paper); padding: 88px 120px 80px; display: flex; flex-direction: column; page-break-after: always; break-after: page; position: relative; overflow: hidden; }
+  .slide:last-child { page-break-after: auto; break-after: auto; }
+  .kicker { font-family: var(--mono); font-size: 24px; color: var(--dim); display: flex; justify-content: space-between; padding-bottom: 20px; border-bottom: 2px solid var(--ink); word-spacing: -0.25em; }
+  h1 { font-size: 112px; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; }
+  h1 em, .red { font-style: normal; color: var(--red); }
+  h2 { font-size: 64px; line-height: 1.2; font-weight: 800; letter-spacing: -0.01em; margin-top: 48px; }
+  p, li { font-size: 32px; line-height: 1.55; }
+  .dim { color: var(--dim); }
+  .small { font-size: 24px; line-height: 1.5; }
+  .gloss { font-size: 24px; line-height: 1.5; color: var(--dim); border-left: 4px solid var(--red); padding-left: 20px; }
+  .gloss b { color: var(--ink); font-weight: 600; }
+  .grow { flex: 1; }
+  .cols { display: grid; gap: 72px; margin-top: 48px; flex: 1; min-height: 0; }
+  .c2 { grid-template-columns: 1fr 1fr; } .c3 { grid-template-columns: repeat(3, 1fr); gap: 0; }
+  .c57 { grid-template-columns: 5fr 7fr; } .c75 { grid-template-columns: 7fr 5fr; }
+  .c3 > div { padding: 32px 40px 0 0; border-top: 2px solid var(--ink); }
+  .c3 > div + div { padding-left: 40px; border-left: 1px solid var(--line); }
+  .no { font-family: var(--mono); font-size: 22px; color: var(--dim); }
+  h3 { font-size: 36px; line-height: 1.35; font-weight: 700; margin-top: 12px; }
+  .num { font-family: var(--mono); font-weight: 500; font-size: 76px; line-height: 1.1; margin-top: 28px; white-space: nowrap; }
+  .num i { font-style: normal; font-size: 40px; color: var(--dim); margin: 0 10px; }
+  ul.list { list-style: none; }
+  ul.list li { padding: 20px 0 20px 36px; border-top: 1px solid var(--line); position: relative; }
+  ul.list li::before { content: ""; position: absolute; left: 4px; top: 44px; width: 16px; height: 2px; background: var(--ink); }
+  ul.list li b { font-weight: 800; }
+  .shot { border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: #fff; }
+  .shot img { display: block; width: 100%; }
+  .phones { display: flex; gap: 32px; align-items: flex-start; }
+  .phones figure { flex: 1; }
+  .phones img { width: 100%; border-radius: 6px; border: 1px solid var(--line); display: block; }
+  figcaption { font-size: 22px; line-height: 1.4; color: var(--dim); margin-top: 12px; }
+  figcaption b { color: var(--ink); display: block; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; font-size: 28px; line-height: 1.45; padding: 18px 24px 18px 0; border-top: 1px solid var(--line); font-weight: 400; }
+  thead th { font-family: var(--mono); font-size: 22px; color: var(--dim); border-top: 2px solid var(--ink); }
+  tbody th { font-weight: 700; } td.m { font-family: var(--mono); white-space: nowrap; font-weight: 500; }
+  .foot { font-family: var(--mono); font-size: 20px; color: var(--dim); display: flex; justify-content: space-between; margin-top: 24px; word-spacing: -0.25em; }
+  .chars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .chars img { width: 100%; display: block; border-radius: 6px; }
+</style>
+</head>
+<body>
+
+<!-- 1. 나는 누구인가 (1분) -->
+<section class="slide">
+  <div class="kicker"><span>01 / 나는 누구인가</span><span>어상경 · 디자인</span></div>
+  <div class="grow" style="display:flex;flex-direction:column;justify-content:center">
+    <h1>만들고, <em>재 보고,</em><br>고치는 콘텐츠 디자이너<br>어상경입니다.</h1>
+    <p class="dim" style="margin-top:28px">지원 직무: 마케팅 콘텐츠 디자이너</p>
+  </div>
+  <div class="cols c3" style="flex:none;margin-top:0">
+    <div><span class="no">강점 1</span><h3>두 안을 만들어 테스트하고 고친다</h3><p class="num">70<i>→</i><span class="red">84%</span></p><p class="small dim">찾기 정답률, DIVE (A 6명 · B 9명)</p></div>
+    <div><span class="no">강점 2</span><h3>생성형 AI로 한 톤의 그림을 만든다</h3><p class="num">23장 + 6명</p><p class="small dim">단서 그림과 인물, LAST ONE</p></div>
+    <div><span class="no">강점 3</span><h3>규칙 문서로 화면과 그림을 맞춘다</h3><p class="num">2개 문서</p><p class="small dim">화면 규칙, 그래픽 규칙, LAST ONE</p></div>
+  </div>
+</section>
+
+<!-- 2. 왜 이렇게 만들었나 (1분 30초) -->
+<section class="slide">
+  <div class="kicker"><span>02 / 왜 이렇게 만들었나</span><span>eosangkyung-jpg.github.io/portfolio</span></div>
+  <h2>채용 담당자가 30초 안에 읽도록 내린 결정 4가지</h2>
+  <div class="cols c57">
+    <ul class="list">
+      <li><b>숫자를 첫 화면에.</b> 강점마다 숫자 하나와 조건(몇 명, 무엇을 비교)을 붙였습니다.</li>
+      <li><b>색 3개, 장식 없음.</b> 작업 화면 캡처가 유일한 그림입니다.</li>
+      <li><b>없는 역량도 표로 공개.</b> 공고 3개와 제 증거를 비교한 표를 소개에 넣었습니다.</li>
+      <li><b>내가 한 일과 팀이 한 일을 분리.</b> 팀 프로젝트는 두 칸으로 나눠 적었습니다.</li>
+    </ul>
+    <div class="shot"><img src="../screenshots/live_index_1440_fold.png" alt="포트폴리오 사이트 첫 화면"></div>
+  </div>
+  <p class="gloss"><b>만든 방법.</b> 글 규칙(brand.md)과 디자인 규칙(DESIGN.md)을 먼저 쓰고, AI(Claude Code)가 그 규칙대로 HTML을 썼습니다. 화면은 1440px과 390px 스크린샷으로 세 번 점검했습니다.</p>
+</section>
+
+<!-- 3. 대표 케이스 (2분) -->
+<section class="slide">
+  <div class="kicker"><span>03 / 대표 케이스: DIVE</span><span>개인 프로젝트 · 2026.10–11</span></div>
+  <h2>글과 그림을 번갈아 보지 않아도 되게</h2>
+  <div class="cols c75">
+    <div>
+      <ul class="list">
+        <li><b>문제.</b> 오디오 도슨트를 못 듣는 청각장애인 관람객은 글 설명과 그림을 번갈아 보며 직접 찾아야 합니다.</li>
+        <li><b>판단.</b> 해설 문장마다 그림이 그 부분으로 확대·이동하게 하고, 자막 칸을 버리고 그림 위에 자막을 겹쳤습니다.</li>
+        <li><b>결과.</b> 찾기 정답률 70% <span class="red">→ 84%</span>, 찾는 시간 5.1초 → 2.5초. 다만 위치가 없는 해설은 67% → 33%로 오히려 낮았습니다.</li>
+      </ul>
+      <p class="gloss" style="margin-top:28px"><b>A/B 테스트란.</b> 두 가지 화면을 서로 다른 사람들에게 보여 주고 어느 쪽이 더 잘 되는지 숫자로 비교하는 방법입니다. 여기서는 A 6명, B 9명이라 경향으로만 말합니다.</p>
+    </div>
+    <div class="phones">
+      <figure><img src="../../assets/dive/a-text.webp" alt="A 글 설명 화면"><figcaption><b>A: 글 설명만</b></figcaption></figure>
+      <figure><img src="../../assets/dive/b-zoom.webp" alt="B 확대 강조 화면"><figcaption><b>B: 확대·강조</b></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 3-2. 케이스 2 -->
+<section class="slide">
+  <div class="kicker"><span>03 / 케이스 2: LAST ONE</span><span>팀 5명 · UI, 디자인 담당 · 2026.11</span></div>
+  <h2>여러 사람이 만들어도 한 작품처럼 보이게</h2>
+  <div class="cols c75">
+    <div>
+      <ul class="list">
+        <li><b>판단.</b> 그림을 뽑기 전에 화면 규칙과 그래픽 규칙을 문서로 먼저 썼습니다.</li>
+        <li><b>만든 것.</b> 인물 6명, 단서 그림 23장, 배경, 로고. 프롬프트를 v1에서 v3까지 고쳤습니다.</li>
+        <li><b>AI 결과에서 잡은 것.</b> 팔레트에서 빠진 2색, 설정과 어긋난 그림자, 실제와 다른 캡처.</li>
+        <li><b>한계.</b> 그림이 몰입에 도움이 됐는지는 숫자로 확인하지 못했습니다.</li>
+      </ul>
+      <p class="gloss" style="margin-top:28px"><b>프롬프트란.</b> AI에게 시키는 말입니다. 그림 AI는 같은 말에도 매번 다른 그림을 내서, 공통 문장과 규격을 정해 두어야 톤이 맞습니다.</p>
+    </div>
+    <div class="chars">
+      <img src="../../assets/lastone/char-athlete.webp" alt="인물 그림"><img src="../../assets/lastone/char-influencer.webp" alt="인물 그림"><img src="../../assets/lastone/char-villain.webp" alt="인물 그림">
+      <img src="../../assets/lastone/char-fav.webp" alt="인물 그림"><img src="../../assets/lastone/char-medic.webp" alt="인물 그림"><img src="../../assets/lastone/char-writer.webp" alt="인물 그림">
+    </div>
+  </div>
+</section>
+
+<!-- 4. 질문에 답하기 (1분) -->
+<section class="slide">
+  <div class="kicker"><span>04 / 질문에 답하기</span><span>역량 매트릭스</span></div>
+  <h2>"광고 경험이 없는데 마케팅 콘텐츠 디자이너인가요?"</h2>
+  <div style="margin-top:40px" class="grow">
+    <table>
+      <thead><tr><th>공고 3개가 요구하는 역량</th><th>판정</th><th>제 증거</th></tr></thead>
+      <tbody>
+        <tr><th>생성형 AI로 비주얼 만들기</th><td class="m">있음</td><td>인물 6명, 단서 그림 23장</td></tr>
+        <tr><th>A/B 테스트하고 결과로 고치기</th><td class="m">있음</td><td>찾기 정답률 70% → 84% (광고가 아니라 서비스 화면)</td></tr>
+        <tr><th>랜딩·상세페이지 만들기</th><td class="m">부족</td><td>소개 페이지를 만들었지만 전환 숫자는 재지 않음</td></tr>
+        <tr><th>영상 편집·모션그래픽</th><td class="m">부족</td><td>시연 화면 녹화까지</td></tr>
+        <tr><th>광고 소재와 성과 지표</th><td class="m red">없음</td><td>경험 없음. 다음 3주에 채웁니다</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="gloss" style="font-size:30px"><b>답.</b> 맞습니다, 광고 소재를 내보내 본 적은 없습니다. 다만 "두 안을 만들어 숫자로 고르는 일"과 "AI로 한 톤의 그림을 뽑는 일"은 이미 했고, 빈칸은 최종 프로젝트로 채웁니다.</p>
+</section>
+
+<!-- 5. 다음 3주 (1분 30초) -->
+<section class="slide">
+  <div class="kicker"><span>05 / 다음 3주</span><span>최종 프로젝트</span></div>
+  <h2>LAST ONE을 알리는 광고 소재를 만들고, 성과를 재서 한 번 고칩니다</h2>
+  <div class="cols c3" style="flex:none">
+    <div><span class="no">1주차</span><h3>메시지 3개, 이미지 소재 3종, 랜딩페이지</h3><p class="small dim" style="margin-top:16px">기준: 배포되고 클릭이 기록된다</p></div>
+    <div><span class="no">2주차</span><h3>15초 세로 영상 3종, 소재 6종 내보내기</h3><p class="small dim" style="margin-top:16px">기준: 소재별 클릭률 표가 채워진다</p></div>
+    <div><span class="no">3주차</span><h3>가장 낮은 소재 고쳐서 다시 재기</h3><p class="small dim" style="margin-top:16px">기준: 전후 숫자가 든 케이스 3</p></div>
+  </div>
+  <div class="cols c2" style="margin-top:40px">
+    <ul class="list">
+      <li><b>채울 역량.</b> 광고 소재와 성과 지표(없음), 전환 페이지(부족), 영상 편집(부족)</li>
+      <li><b>성공 지표.</b> 소재 6종의 클릭률을 실제로 쟀는가, 고친 소재로 다시 쟀는가</li>
+    </ul>
+    <div>
+      <p class="gloss"><b>클릭률(CTR)이란.</b> 광고를 본 사람 중 누른 사람의 비율입니다. 어떤 말과 그림이 사람을 들어오게 하는지 비교하는 기준입니다.</p>
+      <p class="small dim" style="margin-top:24px">목표 숫자는 첫 측정값을 본 뒤 정합니다. 어디에 내보낼지와 팀 동의는 아직 정해야 합니다.</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
