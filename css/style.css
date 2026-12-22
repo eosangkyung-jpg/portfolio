@@ -233,3 +233,5 @@ figcaption b { color: var(--ink); font-weight: 600; display: block; }
 /* 스크린샷 점검 뒤 고침: 케이스 큰 숫자가 흐린 색으로 나오던 것, 한글이 섞인 Mono 글의 넓은 띄어쓰기 */
 .nums p.n { color: var(--ink); margin-top: 0; }
 .mono, .card .fig, thead th, .meta dt, .split h3, .career dt { word-spacing: -0.25em; }
+
+tbody th { word-break: keep-all; overflow-wrap: anywhere; }
