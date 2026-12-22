@@ -37,7 +37,7 @@ a { color: inherit; }
 /* 글 속 링크: 먹 글자 + 주홍 밑줄 */
 .link {
   text-decoration: underline;
-  text-decoration-color: var(--red);
+  text-decoration-color: var(--accent);
   text-decoration-thickness: 2px;
   text-underline-offset: 5px;
   font-weight: 600;
@@ -56,14 +56,14 @@ a { color: inherit; }
   text-decoration: none; font-size: 15px; font-weight: 600;
   display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px;
 }
-.top nav a:hover { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.top nav a:hover { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 6px; }
 
 /* 첫 화면 */
 .hero { padding: 96px 0 0; }
 .hero .label { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 40px; }
 .hero .label span + span::before { content: "/"; margin-right: 16px; color: var(--ink-65); }
 .hero h1 { font-size: 72px; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; max-width: 14em; }
-.hero h1 em { font-style: normal; color: var(--red); }
+.hero h1 em { font-style: normal; color: var(--accent); }
 .hero .sub { margin-top: 24px; font-size: 20px; line-height: 1.5; max-width: 34em; }
 
 .skills { margin-top: 96px; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--ink); }
@@ -73,7 +73,7 @@ a { color: inherit; }
 .skills h2.sk { font-size: 20px; line-height: 1.4; font-weight: 600; letter-spacing: 0; }
 .skills .num { font-family: var(--mono); font-weight: 500; font-size: 40px; line-height: 1.15; margin-top: 24px; white-space: nowrap; }
 .skills .num i { font-style: normal; color: var(--ink-65); font-size: 24px; margin: 0 6px; }
-.skills .num b { font-weight: 500; color: var(--red); }
+.skills .num b { font-weight: 500; color: var(--accent); }
 .skills .cond { margin-top: 8px; color: var(--ink-65); font-size: 14px; line-height: 1.5; }
 
 /* 구역 */
@@ -147,7 +147,7 @@ tbody th { font-weight: 600; }
 .nums { margin-top: 64px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
 .nums .n { font-family: var(--mono); font-weight: 500; font-size: 56px; line-height: 1.1; white-space: nowrap; }
 .nums .n i { font-style: normal; font-size: 28px; color: var(--ink-65); margin: 0 8px; }
-.nums .n b { font-weight: 500; color: var(--red); }
+.nums .n b { font-weight: 500; color: var(--accent); }
 .nums .nt { font-size: 17px; line-height: 1.5; font-weight: 600; margin-top: 12px; color: var(--ink); }
 .nums p { font-size: 14px; line-height: 1.5; color: var(--ink-65); margin-top: 4px; }
 
@@ -181,7 +181,7 @@ figcaption b { color: var(--ink); font-weight: 600; display: block; }
 .links .mono { text-align: right; }
 
 .next { margin-top: 96px; padding-top: 24px; border-top: 1px solid var(--ink); display: flex; justify-content: space-between; align-items: baseline; gap: 24px; flex-wrap: wrap; }
-.next a { font-size: 32px; font-weight: 800; line-height: 1.25; text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 3px; text-underline-offset: 8px; }
+.next a { font-size: 32px; font-weight: 800; line-height: 1.25; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 3px; text-underline-offset: 8px; }
 
 @media (max-width: 900px) {
   :root { --gap-section: 96px; --side: 20px; }
@@ -235,3 +235,127 @@ figcaption b { color: var(--ink); font-weight: 600; display: block; }
 .mono, .card .fig, thead th, .meta dt, .split h3, .career dt { word-spacing: -0.25em; }
 
 tbody th { word-break: keep-all; overflow-wrap: anywhere; }
+
+/* ===== 2026-12-23 모양 바꿈: 흰 바탕, 검정, 파랑. 글꼴은 Pretendard 하나. 규칙은 DESIGN.md ===== */
+:root {
+  --paper: #FFFFFF;
+  --ink: #0E0E10;
+  --accent: #1A3CFF;
+  --ink-65: rgba(14, 14, 16, .66);
+  --ink-15: rgba(14, 14, 16, .16);
+  --on-blue-80: rgba(255, 255, 255, .82);
+  --on-blue-30: rgba(255, 255, 255, .34);
+  --mono: var(--sans);
+}
+.mono { font-size: 14px; font-weight: 600; letter-spacing: 0; }
+.mono, .card .fig, thead th, .meta dt, .split h3, .career dt { word-spacing: normal; }
+.skills .num, .nums .n, .card .fig b { font-family: var(--sans); font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+
+/* 머리 */
+.top { border-bottom: 0; }
+.top .name { font-size: 18px; }
+.top nav a:hover { text-decoration-color: var(--accent); text-decoration-thickness: 3px; }
+
+/* 첫 화면과 케이스 머리: 파랑 면 */
+.hero, .case-head { background: var(--accent); color: #fff; padding: 88px 0 72px; }
+.hero :focus-visible, .case-head :focus-visible { outline-color: #fff; }
+.hero .dim, .case-head .dim { color: var(--on-blue-80); }
+.hero .label { gap: 0 20px; margin-bottom: 48px; font-size: 16px; font-weight: 700; }
+.hero .label span + span::before { content: ""; display: inline-block; width: 20px; height: 2px; background: #fff; margin-right: 20px; vertical-align: middle; }
+.hero .label span.dim { font-weight: 500; }
+.hero h1 { font-size: 88px; line-height: 1.08; letter-spacing: -0.035em; max-width: 12em; }
+.hero h1 em { color: var(--accent); background: #fff; padding: 0 .12em; margin: 0 -.04em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.hero .sub { margin-top: 32px; font-size: 22px; line-height: 1.5; font-weight: 500; max-width: 30em; }
+.skills { margin-top: 88px; border-top: 3px solid #fff; }
+.skills li { padding-top: 28px; }
+.skills li + li { border-left: 1px solid var(--on-blue-30); }
+.skills .no { display: none; }
+.skills h2.sk { font-size: 20px; font-weight: 700; }
+.skills .num { font-size: 64px; line-height: 1.05; margin-top: 20px; }
+.skills .num i { color: var(--on-blue-80); font-size: 36px; margin: 0 4px; }
+.skills .num b, .skills li:not(:first-child) .num b { color: #fff; font-weight: 800; }
+.skills .cond { margin-top: 12px; color: var(--on-blue-80); font-size: 15px; }
+
+.case-head .back { margin-bottom: 32px; }
+.case-head h1 { font-size: 104px; line-height: 1; letter-spacing: -0.04em; }
+.case-head .one { font-size: 22px; font-weight: 500; line-height: 1.5; }
+.meta { border-top: 3px solid #fff; }
+.meta dt { font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--on-blue-80); }
+.meta dd { font-weight: 700; }
+.nums { gap: 0; border-top: 1px solid var(--on-blue-30); padding-top: 32px; }
+.nums > div { padding-right: 32px; }
+.nums > div + div { padding-left: 32px; border-left: 1px solid var(--on-blue-30); }
+.nums .n { font-size: 72px; line-height: 1.05; }
+.nums p.n { color: #fff; }
+.nums .n i { color: var(--on-blue-80); font-size: 36px; margin: 0 4px; }
+.nums .n b { color: #fff; font-weight: 800; }
+.nums .nt { color: #fff; font-weight: 700; }
+.nums p { color: var(--on-blue-80); }
+
+/* 구역 */
+.section > .wrap > .head { border-bottom: 4px solid var(--ink); padding-bottom: 20px; margin-bottom: 48px; }
+.section h2 { font-size: 56px; line-height: 1.1; letter-spacing: -0.03em; }
+
+/* 카드 */
+.cards { gap: 32px; }
+.card .shot { border-radius: 0; }
+.card .no { margin-top: 20px; justify-content: flex-start; color: var(--ink); }
+.card .no span:first-child { display: none; }
+.card h3 { font-size: 34px; line-height: 1.15; letter-spacing: -0.02em; margin-top: 6px; }
+.card .fig { border-top: 3px solid var(--ink); font-family: var(--sans); font-size: 15px; color: var(--ink-65); }
+.card .fig b { font-size: 32px; line-height: 1.2; color: var(--accent); }
+.card.soon .shot { background: var(--ink); border: 0; }
+.card.soon .shot span { background: none; color: #fff; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; padding: 0; }
+.card.soon h3, .card.soon p { color: var(--ink); }
+.card.soon .no { color: var(--ink-65); }
+
+/* 소개, 표 */
+.about .lead { font-size: 28px; line-height: 1.35; font-weight: 800; letter-spacing: -0.02em; }
+.career { border-top: 3px solid var(--ink); }
+.career dt { font-size: 14px; font-weight: 600; line-height: 1.8; }
+.words li b { color: var(--accent); }
+caption { font-size: 22px; font-weight: 800; letter-spacing: -0.01em; }
+thead th { border-top: 3px solid var(--ink); font-family: var(--sans); font-size: 14px; font-weight: 600; }
+td.mark { font-family: var(--sans); font-weight: 800; }
+tbody th { font-weight: 700; }
+
+/* 연락, 바닥 */
+.contact p { font-size: 28px; line-height: 1.35; font-weight: 800; letter-spacing: -0.02em; }
+.contact ul { border-top: 3px solid var(--ink); }
+.contact ul li:first-child { border-top: 0; }
+.foot { background: var(--ink); color: var(--on-blue-80); border-top: 0; padding: 32px 0 40px; }
+
+/* 케이스 본문 */
+.step { border-top: 4px solid var(--ink); }
+.step > header .no { color: var(--accent); font-size: 16px; font-weight: 800; }
+.step > header h2 { font-size: 40px; letter-spacing: -0.02em; }
+.step .body h3 { font-weight: 800; }
+.split > div { border-top: 3px solid var(--ink); }
+.step .body .split h3 { font-family: var(--sans); font-size: 15px; font-weight: 800; color: var(--accent); }
+.shots img, .wide img { border-radius: 0; }
+.links { border-top: 3px solid var(--ink); }
+.links li:first-child { border-top: 0; }
+.next { border-top: 4px solid var(--ink); }
+.next a { font-size: 40px; letter-spacing: -0.02em; }
+
+@media (max-width: 900px) {
+  .hero, .case-head { padding: 48px 0 48px; }
+  .hero .label { margin-bottom: 28px; gap: 4px 12px; font-size: 14px; }
+  .hero .label span + span::before { width: 12px; margin-right: 12px; }
+  .hero h1 { font-size: 46px; line-height: 1.14; }
+  .case-head h1 { font-size: 60px; }
+  .hero .sub, .case-head .one { font-size: 18px; margin-top: 24px; }
+  .skills { margin-top: 48px; }
+  .skills li + li { border-left: 0; border-top: 1px solid var(--on-blue-30); }
+  .skills .num { font-size: 52px; }
+  .section h2 { font-size: 38px; }
+  .step > header h2 { font-size: 30px; }
+  .card h3 { font-size: 30px; }
+  .about .lead, .contact p { font-size: 22px; }
+  .meta div:nth-child(n+3) { border-top: 1px solid var(--on-blue-30); }
+  .nums { padding-top: 24px; }
+  .nums > div, .nums > div + div { padding: 0; border-left: 0; }
+  .nums > div + div { border-top: 1px solid var(--on-blue-30); padding-top: 24px; }
+  .nums .n { font-size: 52px; }
+  .next a { font-size: 28px; }
+}

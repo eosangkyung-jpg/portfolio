@@ -4,16 +4,15 @@
 <meta charset="utf-8">
 <title>발표 자료 | 어상경</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
   @page { size: 1920px 1080px; margin: 0; }
-  :root { --paper:#F5F2EC; --ink:#17150F; --red:#D9401F; --dim:rgba(23,21,15,.65); --line:rgba(23,21,15,.15);
-    --sans:"Pretendard Variable",Pretendard,"Malgun Gothic",sans-serif; --mono:"JetBrains Mono","Pretendard Variable",Pretendard,monospace; }
+  :root { --paper:#FFFFFF; --ink:#0E0E10; --red:#1A3CFF; --dim:rgba(14,14,16,.66); --line:rgba(14,14,16,.16);
+    --sans:"Pretendard Variable",Pretendard,"Malgun Gothic",sans-serif; --mono:var(--sans); }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: #ccc; font-family: var(--sans); color: var(--ink); word-break: keep-all; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .slide { width: 1920px; height: 1080px; background: var(--paper); padding: 88px 120px 80px; display: flex; flex-direction: column; page-break-after: always; break-after: page; position: relative; overflow: hidden; }
   .slide:last-child { page-break-after: auto; break-after: auto; }
-  .kicker { font-family: var(--mono); font-size: 24px; color: var(--dim); display: flex; justify-content: space-between; padding-bottom: 20px; border-bottom: 2px solid var(--ink); word-spacing: -0.25em; }
+  .kicker { font-family: var(--mono); font-size: 24px; color: var(--dim); display: flex; justify-content: space-between; padding-bottom: 20px; border-bottom: 4px solid var(--ink); font-weight: 600; }
   h1 { font-size: 112px; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; }
   h1 em, .red { font-style: normal; color: var(--red); }
   h2 { font-size: 64px; line-height: 1.2; font-weight: 800; letter-spacing: -0.01em; margin-top: 48px; }
@@ -30,7 +29,7 @@
   .c3 > div + div { padding-left: 40px; border-left: 1px solid var(--line); }
   .no { font-family: var(--mono); font-size: 22px; color: var(--dim); }
   h3 { font-size: 36px; line-height: 1.35; font-weight: 700; margin-top: 12px; }
-  .num { font-family: var(--mono); font-weight: 500; font-size: 76px; line-height: 1.1; margin-top: 28px; white-space: nowrap; }
+  .num { font-family: var(--sans); font-weight: 800; letter-spacing: -0.03em; font-size: 84px; line-height: 1.1; margin-top: 28px; white-space: nowrap; }
   .num i { font-style: normal; font-size: 40px; color: var(--dim); margin: 0 10px; }
   ul.list { list-style: none; }
   ul.list li { padding: 20px 0 20px 36px; border-top: 1px solid var(--line); position: relative; }
@@ -47,15 +46,26 @@
   th, td { text-align: left; vertical-align: top; font-size: 28px; line-height: 1.45; padding: 18px 24px 18px 0; border-top: 1px solid var(--line); font-weight: 400; }
   thead th { font-family: var(--mono); font-size: 22px; color: var(--dim); border-top: 2px solid var(--ink); }
   tbody th { font-weight: 700; } td.m { font-family: var(--mono); white-space: nowrap; font-weight: 500; }
-  .foot { font-family: var(--mono); font-size: 20px; color: var(--dim); display: flex; justify-content: space-between; margin-top: 24px; word-spacing: -0.25em; }
+  .foot { font-family: var(--mono); font-size: 20px; color: var(--dim); display: flex; justify-content: space-between; margin-top: 24px; }
   .chars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .chars img { width: 100%; display: block; border-radius: 6px; }
+  .slide.blue { background: var(--red); color: #fff; }
+  .slide.blue .kicker, .slide.blue .dim, .slide.blue .no { color: rgba(255,255,255,.82); }
+  .slide.blue .kicker { border-bottom-color: #fff; }
+  .slide.blue h1 em { color: var(--red); background: #fff; padding: 0 .12em; }
+  .slide.blue .red { color: #fff; }
+  .slide.blue .c3 > div { border-top: 4px solid #fff; }
+  .slide.blue .c3 > div + div { border-left-color: rgba(255,255,255,.34); }
+  .slide.blue .num i { color: rgba(255,255,255,.82); }
+  h1 { letter-spacing: -0.035em; } h2 { letter-spacing: -0.03em; }
+  .c3 > div { border-top-width: 4px; } thead th { border-top-width: 4px; font-weight: 600; } td.m { font-weight: 800; }
+  .shot, .phones img, .chars img { border-radius: 0; }
 </style>
 </head>
 <body>
 
 <!-- 1. 나는 누구인가 (1분) -->
-<section class="slide">
+<section class="slide blue">
   <div class="kicker"><span>01 / 나는 누구인가</span><span>어상경 · 디자인</span></div>
   <div class="grow" style="display:flex;flex-direction:column;justify-content:center">
     <h1>만들고, <em>재 보고,</em><br>고치는 콘텐츠 디자이너<br>어상경입니다.</h1>
@@ -115,11 +125,11 @@
   <h2>규칙을 먼저 쓰고, AI가 어긴 곳을 잡았습니다</h2>
   <div class="cols c57">
     <ul class="list">
-      <li><b>규칙 1: 색 3개, 장식 없음.</b> 주홍은 한 화면에 3번까지만 씁니다.</li>
+      <li><b>규칙 1: 색 3개, 글꼴 하나.</b> 흰색, 검정, 파랑. 파랑 면은 한 페이지에 하나만 씁니다.</li>
       <li><b>규칙 2: 숫자에는 조건을.</b> 강점마다 숫자 하나와 조건(몇 명, 무엇을 비교)을 붙였습니다.</li>
-      <li><b>AI 실수를 잡은 것.</b> 주홍이 첫 화면에 4번 쓰여 규칙을 넘겼고, 근거 없는 문장("팀이 그대로 씀")이 들어가 있었습니다. 둘 다 고쳤습니다.</li>
+      <li><b>AI 실수를 잡은 것.</b> 근거 없는 문장("팀이 그대로 씀")이 들어가 있었고, 첫 판은 AI가 만든 티가 났습니다. 문장을 빼고 모양을 다시 잡았습니다.</li>
     </ul>
-    <div class="shot"><img src="../screenshots/v5_index_1440_fold.png" alt="포트폴리오 사이트 첫 화면"></div>
+    <div class="shot"><img src="../screenshots/v8_index_1440_fold.png" alt="포트폴리오 사이트 첫 화면"></div>
   </div>
   <p class="gloss"><b>만든 방법.</b> 글 규칙(brand.md)과 디자인 규칙(DESIGN.md)을 먼저 쓰고, AI(Claude Code)가 그 규칙대로 HTML을 썼습니다. 화면은 1440px과 390px 스크린샷으로 세 번 점검했습니다.</p>
 </section>
