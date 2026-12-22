@@ -70,7 +70,7 @@ a { color: inherit; }
 .skills li { padding: 24px 24px 0 0; }
 .skills li + li { padding-left: 24px; border-left: 1px solid var(--ink-15); }
 .skills .no { display: block; margin-bottom: 16px; }
-.skills h3 { font-size: 20px; line-height: 1.4; font-weight: 600; }
+.skills h2.sk { font-size: 20px; line-height: 1.4; font-weight: 600; letter-spacing: 0; }
 .skills .num { font-family: var(--mono); font-weight: 500; font-size: 40px; line-height: 1.15; margin-top: 24px; white-space: nowrap; }
 .skills .num i { font-style: normal; color: var(--ink-65); font-size: 24px; margin: 0 6px; }
 .skills .num b { font-weight: 500; color: var(--red); }
@@ -141,7 +141,7 @@ tbody th { font-weight: 600; }
 .nums .n { font-family: var(--mono); font-weight: 500; font-size: 56px; line-height: 1.1; white-space: nowrap; }
 .nums .n i { font-style: normal; font-size: 28px; color: var(--ink-65); margin: 0 8px; }
 .nums .n b { font-weight: 500; color: var(--red); }
-.nums h3 { font-size: 17px; font-weight: 600; margin-top: 12px; }
+.nums .nt { font-size: 17px; line-height: 1.5; font-weight: 600; margin-top: 12px; color: var(--ink); }
 .nums p { font-size: 14px; line-height: 1.5; color: var(--ink-65); margin-top: 4px; }
 
 .step { margin-top: 96px; padding-top: 24px; border-top: 1px solid var(--ink); display: grid; grid-template-columns: 3fr 9fr; gap: 40px; }
@@ -158,7 +158,7 @@ tbody th { font-weight: 600; }
 
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
 .split > div { border-top: 1px solid var(--ink-15); padding-top: 16px; }
-.split h4 { margin: 0 0 8px; font-family: var(--mono); font-size: 13px; font-weight: 500; color: var(--ink-65); }
+.step .body .split h3 { margin: 0 0 8px; font-family: var(--mono); font-size: 13px; line-height: 1.5; font-weight: 500; color: var(--ink-65); }
 
 .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 300px)); gap: 40px; }
 .shots.three { grid-template-columns: repeat(3, minmax(0, 260px)); gap: 24px; }
@@ -188,7 +188,7 @@ figcaption b { color: var(--ink); font-weight: 600; display: block; }
   .skills { margin-top: 64px; grid-template-columns: 1fr; }
   .skills li, .skills li + li { padding: 24px 0; border-left: 0; }
   .skills li + li { border-top: 1px solid var(--ink-15); }
-  .skills h3 { font-size: 18px; }
+  .skills h2.sk { font-size: 18px; }
   .skills .num { margin-top: 16px; }
   .section h2, .step > header h2 { font-size: 26px; }
   .cards { grid-template-columns: 1fr; gap: 64px; }
@@ -224,4 +224,4 @@ figcaption b { color: var(--ink); font-weight: 600; display: block; }
 
 /* 스크린샷 점검 뒤 고침: 케이스 큰 숫자가 흐린 색으로 나오던 것, 한글이 섞인 Mono 글의 넓은 띄어쓰기 */
 .nums p.n { color: var(--ink); margin-top: 0; }
-.mono, .card .fig, thead th, .meta dt, .split h4 { word-spacing: -0.25em; }
+.mono, .card .fig, thead th, .meta dt, .split h3 { word-spacing: -0.25em; }
