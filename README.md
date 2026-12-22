@@ -45,6 +45,7 @@ docs/screenshots/     화면 점검 스크린샷
 | 첫 화면 | Claude Code | [prompts/02_사이트.md](prompts/02_사이트.md) | 한 줄 소개와 디자인 방향을 AI 추천안으로 진행하도록 맡김 |
 | 디자인 규칙 | Claude Code | [prompts/01_나를_정의.md](prompts/01_나를_정의.md) | 위와 같음 |
 | 케이스 글 | Claude Code | [prompts/02_사이트.md](prompts/02_사이트.md) | 1차·2차 때 내가 내린 결정과 기록이 글의 재료 |
+| 실무 경력과 소개 | Claude Code | [prompts/05_경력.md](prompts/05_경력.md) | 질문 30개에 직접 답함. 직함 표기와 경력을 소구하는 방향을 정함 |
 | 화면 점검 | Claude Code, Playwright | [prompts/02_사이트.md](prompts/02_사이트.md) | |
 
 자세한 기록은 [docs/위임로그/어상경.md](docs/위임로그/어상경.md)에 있습니다.
