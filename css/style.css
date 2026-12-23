@@ -364,3 +364,18 @@ tbody th { font-weight: 700; }
 .card .shot { aspect-ratio: 2 / 1; }
 .card .shot img { object-position: top center; }
 @media (max-width: 900px) { .card .shot { aspect-ratio: 2 / 1; } }
+
+/* 2026-12-23 성과를 첫 화면 아래 구역으로 */
+.hero { padding-bottom: 96px; }
+.results .skills { margin-top: 0; border-top: 0; }
+.results .skills li { padding-top: 8px; }
+.results .skills li + li { border-left: 1px solid var(--ink-15); }
+.results .skills .sk { font-size: 20px; line-height: 1.4; font-weight: 700; }
+.results .skills .num i { color: var(--ink-65); }
+.results .skills .num b, .results .skills li:not(:first-child) .num b { color: var(--accent); }
+.results .skills .num { color: var(--accent); }
+.results .skills .cond { color: var(--ink-65); }
+@media (max-width: 900px) {
+  .results .skills li + li { border-left: 0; border-top: 1px solid var(--ink-15); }
+  .results .skills li { padding: 24px 0; }
+}
