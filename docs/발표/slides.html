@@ -81,16 +81,32 @@
   .slide.blue .lab { font-size: 30px; font-weight: 600; }
   .phones img { height: 600px; object-fit: cover; object-position: top; }
   .phones { align-items: flex-end; }
+  /* 표지와 마무리 장 */
+  .cover h1 { font-size: 196px; line-height: 1.2; letter-spacing: -0.045em; }
+  .cover .who { font-size: 44px; font-weight: 700; display: flex; justify-content: space-between; align-items: baseline; border-top: 4px solid #fff; padding-top: 28px; }
+  .cover .who span + span { font-weight: 500; font-size: 30px; color: rgba(255,255,255,.82); }
+  .intro h2 { margin-top: 40px; }
+  .intro .num { font-size: 120px; color: var(--red); }
+  .intro .num i { color: var(--ink); }
+  .intro .lab { font-size: 34px; font-weight: 700; }
 </style>
 </head>
 <body>
 
-<!-- 1. 나는 누구인가 (1분) -->
-<section class="slide blue">
-  <div class="kicker"><span>어상경</span><span>마케팅 콘텐츠 디자이너 지원</span></div>
+<!-- 0. 표지 -->
+<section class="slide blue cover">
+  <div class="kicker"><span>포트폴리오 발표</span><span>2026.12.23</span></div>
   <div class="grow" style="display:flex;flex-direction:column;justify-content:center">
-    <h1>만들고, <em>재 보고,</em><br>고치는 콘텐츠 디자이너<br>어상경입니다.</h1>
+    <h1>만들고,<br><em>재 보고,</em><br>고치는</h1>
   </div>
+  <p class="who"><span>콘텐츠 디자이너 어상경</span><span>eosangkyung-jpg.github.io/portfolio</span></p>
+</section>
+
+<!-- 1. 나는 누구인가 (1분) -->
+<section class="slide intro">
+  <div class="kicker"><span>어상경</span><span>마케팅 콘텐츠 디자이너 지원</span></div>
+  <h2>실무 2년, 그리고<br>숫자로 남긴 프로젝트 두 개</h2>
+  <div class="grow"></div>
   <div class="cols c3" style="flex:none;margin-top:0">
     <div><p class="lab">테스트로 고칩니다</p><p class="num">70<i>→</i>84%</p></div>
     <div><p class="lab">생성형 AI로 만듭니다</p><p class="num">23장 + 6명</p></div>
@@ -172,6 +188,15 @@
     <div><span class="no">3주차</span><h3>케이스로 정리하기</h3></div>
   </div>
   <p class="sub2" style="margin-top:56px">남은 숙제: 참가자 대부분이 PC로 참여함, 위치가 없는 해설은 67% → 33%</p>
+</section>
+
+<!-- 7. 마무리 -->
+<section class="slide blue cover">
+  <div class="kicker"><span>어상경</span><span>질문 3분</span></div>
+  <div class="grow" style="display:flex;flex-direction:column;justify-content:center">
+    <h1>감사합니다.<br><em>Q&amp;A</em></h1>
+  </div>
+  <p class="who"><span>콘텐츠 디자이너 어상경</span><span>eosangkyung-jpg.github.io/portfolio</span></p>
 </section>
 
 </body>
